@@ -1,5 +1,9 @@
 # 🌱 AgriAI — Machine-Learning Crop Recommender
 
+![Python](https://img.shields.io/badge/Python-3.12-blue) ![scikit-learn](https://img.shields.io/badge/scikit--learn-ensemble-orange) ![Streamlit](https://img.shields.io/badge/Streamlit-app-red) ![Top--3 accuracy](https://img.shields.io/badge/top--3%20accuracy-86%25-green)
+
+> **Live demo:** _add your Streamlit URL here_ (`https://<your-app>.streamlit.app`)
+
 A machine-learning system that recommends suitable crops for a field from soil nutrients
 (**N, P, K**), **soil pH**, **temperature**, **humidity** and **rainfall**, trained on
 **7,950 records across 64 crops**. It combines three kinds of machine learning:
@@ -37,6 +41,18 @@ A machine-learning system that recommends suitable crops for a field from soil n
 - **📊 Data explorer**: descriptive statistics, ANOVA F-test, correlations, distributions.
 - **🧪 Model performance**: 7-algorithm comparison, tuning and ensemble results, best
   hyperparameters, learning curve, 22- vs 64-crop comparison, confusions, soil-type test.
+
+## Screenshots and figures
+
+| Model comparison | Feature importance |
+|---|---|
+| ![Model comparison](reports/figures/model_comparison.png) | ![Feature importance](reports/figures/feature_importance.png) |
+
+| Learning curve | Crop families (dendrogram) |
+|---|---|
+| ![Learning curve](reports/figures/learning_curve.png) | ![Crop dendrogram](reports/figures/crop_dendrogram.png) |
+
+_App screenshots: add `docs/app-recommend.png` and reference it here once captured from the live app._
 
 ## Project structure
 
@@ -228,3 +244,7 @@ with at least 25% confidence is chosen. Example: on a typical chickpea field, ad
 ---
 *Academic project for the Machine Learning course. Recommendations are suggestions,
 not agronomic advice.*
+
+## Author
+
+**Jabezlin Sam K**, B.Tech CSE (AI/ML), SRM Institute of Science and Technology, Chennai. Built as a Machine Learning course project.
